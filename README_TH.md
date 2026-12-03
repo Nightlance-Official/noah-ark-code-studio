@@ -6,7 +6,7 @@
 
 **โปรแกรม IDE ช่วยเขียน รีวิว และแก้โค้ดด้วย AI บน Windows — เน้นความปลอดภัยด้วย Diff-First, ย้อนกลับ Checkpoint ใน 1 คลิก, ตัวเบรกกันผลาญ API Key, รองรับทั้ง Local & Cloud AI และซื้อขาดออฟไลน์ (ไม่จ่ายรายเดือน)**
 
-- **ดาวน์โหลดเวอร์ชันล่าสุด (Windows 64-bit):** [ดาวน์โหลด `NoahArkCodeStudio_Setup_v1.0.0.exe`](https://github.com/Nightlance-Official/noah-ark-code-studio/releases/latest)
+- **ดาวน์โหลดเวอร์ชันล่าสุด (Windows 64-bit):** [ดาวน์โหลด `NoahArkCodeStudio`](https://github.com/Nightlance-Official/noah-ark-code-studio/releases/latest)
 - **ติดต่อสั่งซื้อคีย์ / เพจทางการ:** [Nightlance Official (Facebook)](https://www.facebook.com/NightlanceOfficial)
 - **โปรแกรมแชทหลักคู่หู (ฟรี):** [Noah Ark AI Chat](https://github.com/Nightlance-Official/noah-ark-ai-chat)
 
