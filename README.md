@@ -6,7 +6,7 @@
 
 **A lightweight, standalone Windows AI Coding IDE — Diff-First editing, 1-click Checkpoint Rollback, Anti-Burn API guardrails, Local & Cloud BYOK, and a One-Time Offline License (no monthly subscription).**
 
-- **Latest Release (Windows 64-bit):** [Download `NoahArkCodeStudio_Setup_v1.0.0.exe`](https://github.com/Nightlance-Official/noah-ark-code-studio/releases/latest)
+- **Latest Release (Windows 64-bit):** [Download `NoahArkCodeStudio`](https://github.com/Nightlance-Official/noah-ark-code-studio/releases/latest)
 - **Purchase License Key / Official Page:** [Nightlance Official (Facebook)](https://www.facebook.com/NightlanceOfficial)
 - **Free Companion Chat App:** [Noah Ark AI Chat](https://github.com/Nightlance-Official/noah-ark-ai-chat)
 
