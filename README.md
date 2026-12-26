@@ -4,7 +4,7 @@
 
 # Noah Ark Code Studio
 
-**A lightweight, standalone Windows AI Coding IDE — Diff-First editing, 1-click Checkpoint Rollback, Fresh-Context Critic Pass, Local & Cloud BYOK, and a fair 30-day trial with a One-Time Offline License (no monthly subscription).**
+**A lightweight, standalone Windows AI Coding IDE — Diff-First editing, 1-click Checkpoint Rollback, Fresh-Context Critic Pass, Local & Cloud BYOK, and a fair 30-day trial with a One-Time `v1.x` Offline License (all `v1.x` updates included, no monthly subscription).**
 
 - **Latest Release (Windows 64-bit):** [Download `NoahArkCodeStudio`](https://github.com/Nightlance-Official/noah-ark-code-studio/releases/latest)
 - **Official Website:** [nightlance.pages.dev](https://nightlance.pages.dev)
@@ -14,8 +14,6 @@
 ---
 
 ## Screenshots
-
-<!-- Replace the <img> tags below when updated screenshots are ready -->
 
 ### Interactive Hunk-Level Diff Review (`Edit` Mode)
 <img width="2880" height="1704" alt="Noah Ark Code Studio Diff Review" src="https://github.com/user-attachments/assets/3b1fcb13-063b-4c41-9762-d7ac2eed38fb" />
@@ -30,7 +28,7 @@
 
 ## Why Noah Ark Code Studio?
 
-- **Fair 30-Day Trial & One-Time Offline License:** Try every feature free for 30 days—if the trial expires, the IDE switches cleanly to **Read-Only mode** without ever locking your project files or chat history. Unlock permanently with a one-time Ed25519 offline license key (no monthly fees, no cloud account login, and reinstalling Windows on the same motherboard/CPU still accepts your existing key).
+- **Fair 30-Day Trial & One-Time `v1.x` Offline License:** Try every feature free for 30 days—if the trial expires, the IDE switches cleanly to **Read-Only mode** without ever locking your project files or chat history. Unlock `v1.x` with a one-time Ed25519 **`v1.x` offline license key** (all `v1.x` updates included, no monthly fees, no cloud account login, and reinstalling Windows on the same motherboard/CPU still accepts your existing key).
 - **Bring Your Own AI (Local + Cloud):** Code 100% offline with **Ollama**, **LM Studio**, or **llama.cpp**, or plug in your own API keys for **Google Gemini, OpenRouter, NVIDIA NIM, Groq, DeepSeek, OpenAI, Mistral AI**, and custom OpenAI-compatible endpoints.
 - **Engineered for Code Quality & Safety:** Combines **Hunk-Level Diff Review**, **Fresh-Context Critic Pass**, **Automatic Checkpoints**, **Workspace Jail**, **Sensitive File Guards (`.env`, `.key`, `.pem`)**, and **Anti-Burn** cost/token guardrails so AI loops never corrupt files or drain API credits.
 
@@ -69,15 +67,15 @@
 
 ---
 
-## Installation, Free Trial & Offline License Activation
+## Installation, Free Trial & `v1.x` Offline License Activation
 
 1. Download the latest **`NoahArkCodeStudio_Setup`** installer from the [Releases page](https://github.com/Nightlance-Official/noah-ark-code-studio/releases/latest) and run the setup wizard (no separate Python installation required).
    > **Note on Windows SmartScreen:** Because this is an independent desktop release without a paid EV code-signing certificate, Windows may display a blue *"Windows protected your PC"* prompt on first run. Click **More info** -> **Run anyway** to proceed.
 2. **Start Your 30-Day Free Trial:** Launch **Noah Ark Code Studio** to start using all features immediately for 30 days. If the trial period ends, the app switches to **Read-Only mode** (your files and history remain completely accessible).
-3. **Activating a Permanent Offline License:**
+3. **Activating a `v1.x` Offline License (All `v1.x` Updates Included, No Subscription):**
    - Open the **License Activation** window inside the app and click **Copy Machine ID** (`NCS-XXXX-XXXX-XXXX`).
-   - Send your Machine ID to our official page to purchase a one-time license key: [Nightlance Official (Facebook)](https://www.facebook.com/NightlanceOfficial).
-   - Paste your received **License Key** (`NACS1....`) and click **Activate License** — unlocks permanently and verifies **100% offline** (reinstalling Windows on the same hardware continues to work with the same key).
+   - Send your Machine ID to our official page to purchase a one-time `v1.x` license key: [Nightlance Official (Facebook)](https://www.facebook.com/NightlanceOfficial).
+   - Paste your received **License Key** (`NACS1....`) and click **Activate License** — unlocks `v1.x` with no expiration (all `v1.x` updates included) and verifies **100% offline** (reinstalling Windows on the same hardware continues to work with the same key).
 4. **Updating to a newer version:** Use **Settings -> Check for Updates**, download the latest installer, and install directly over your current version. Your `license.key`, settings, project chats, and checkpoints in `%LOCALAPPDATA%\NoahArkCodeStudio\` are preserved automatically.
 
 ### System Requirements
@@ -89,7 +87,7 @@
 
 ## License & Open Source Notices
 
-Noah Ark Code Studio is proprietary commercial software offering a 30-day evaluation period and permanent per-machine offline licensing.
+Noah Ark Code Studio is proprietary commercial software offering a 30-day evaluation period and one-time per-machine **`v1.x` offline licensing** (all `v1.x` updates included, no subscription).
 
 This application dynamically links to **Qt for Python (PySide6)** and **Qt6** libraries licensed under the **GNU Lesser General Public License v3.0 (LGPLv3)**. All Qt/PySide6 shared libraries (`.dll` / `.pyd`) remain separate, replaceable files inside the installation directory in compliance with LGPLv3 Section 4(d)(1). Full third-party notices are included in `THIRD-PARTY-LICENSES.txt` and viewable inside **Settings -> Open Source Licenses**.
 
